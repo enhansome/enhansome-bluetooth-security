@@ -66,10 +66,10 @@
                 "language": "Go",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-25T04:33:10Z",
-                "open_issues": 37,
+                "open_issues": 38,
                 "owner": "bettercap",
                 "repo": "bettercap",
-                "stars": 20371,
+                "stars": 20380,
                 "topics": [
                   "ble",
                   "deauthentication-attack",
@@ -139,7 +139,7 @@
                 "open_issues": 32,
                 "owner": "nccgroup",
                 "repo": "Sniffle",
-                "stars": 1212,
+                "stars": 1214,
                 "topics": [
                   "ble",
                   "bluetooth",
@@ -862,7 +862,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T05:39:46.551Z",
+    "last_updated": "2026-11-30T06:13:15.386Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of Bluetooth BR/EDR/LE security resources",
@@ -874,7 +874,7 @@
       "open_issues": 1,
       "owner": "engn33r",
       "repo": "awesome-bluetooth-security",
-      "stars": 625,
+      "stars": 626,
       "topics": [
         "awesome",
         "awesome-list",

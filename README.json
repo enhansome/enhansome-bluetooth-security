@@ -40,7 +40,7 @@
             "open_issues": 5,
             "owner": "RCayre",
             "repo": "injectable-firmware",
-            "stars": 76,
+            "stars": 77,
             "topics": []
           },
           "first_seen": "2026-08-28T09:34:34.523Z"
@@ -69,7 +69,7 @@
                 "open_issues": 38,
                 "owner": "bettercap",
                 "repo": "bettercap",
-                "stars": 20380,
+                "stars": 20386,
                 "topics": [
                   "ble",
                   "deauthentication-attack",
@@ -508,7 +508,7 @@
                 "open_issues": 21,
                 "owner": "seemoo-lab",
                 "repo": "internalblue",
-                "stars": 794,
+                "stars": 795,
                 "topics": [
                   "android",
                   "ble",
@@ -862,7 +862,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T06:13:15.386Z",
+    "last_updated": "2026-12-01T14:18:55.581Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of Bluetooth BR/EDR/LE security resources",
